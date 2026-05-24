@@ -1,0 +1,8 @@
+spring:
+  jpa:
+    hibernate:
+      ddl-auto: validate
+  quartz:
+    job-store-type: jdbc
+    jdbc:
+      initialize-schema: never
